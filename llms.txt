@@ -1,0 +1,17 @@
+# Ruoqu
+
+> Ruoqu vertaa koko ostoskorisi hintaa lähikaupoissa ja kertoo, missä se on halvin. Suomalainen ruoan hintavertailusovellus iPhonelle ja Androidille.
+
+Ruoqu on suomalaisen Ruoqu Oy:n kehittämä ilmainen sovellus. Käyttäjä kokoaa ostoskorin, ja sovellus vertaa sen hintaa lähikaupoissa (K-Citymarket, K-Supermarket, K-Market, Prisma, S-market, Sale, Alepa ja Lidl). Hinnat perustuvat käyttäjien jakamiin ostoihin, ja arvioidut hinnat on merkitty.
+
+## Sivut
+
+- [Etusivu](https://ruoqu.fi/): mitä Ruoqu tekee ja miten se toimii
+- [Usein kysyttyä](https://ruoqu.fi/ukk.html): vastaukset yleisimpiin kysymyksiin
+- [Tuki](https://ruoqu.fi/tuki.html): yhteystiedot ja tilin poisto
+- [Tietosuojaseloste](https://ruoqu.fi/tietosuoja.html)
+
+## Muut kielet
+
+- [Svenska](https://ruoqu.fi/sv.html)
+- [English](https://ruoqu.fi/en.html)
